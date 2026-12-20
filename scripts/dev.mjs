@@ -16,7 +16,7 @@ const TASKS = [
       'server/index.mjs',
     ],
   },
-  { name: 'web', color: '\u001b[35m', command: 'npx', args: ['vite'] },
+  { name: 'web', color: '\u001b[35m', command: process.execPath, args: ['node_modules/vite/bin/vite.js'] },
 ]
 
 const RESET = '\u001b[0m'
